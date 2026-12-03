@@ -19,6 +19,6 @@ A collection of computational physics projects developed using python.
 2. Numerical Integration
 3. Quantum Tunneling
 
-##Author
+## Author
 Shreyam Misra
 Physics Undergraduate
